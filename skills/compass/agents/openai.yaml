@@ -1,0 +1,4 @@
+# Codex reads this file. It keeps Codex from starting compass on its own:
+# the skill runs only when the user calls it with $compass.
+policy:
+  allow_implicit_invocation: false
