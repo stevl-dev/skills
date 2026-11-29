@@ -1,6 +1,8 @@
 ---
 name: compass
-description: Audit a repository for how well it suits agentic development and highlight the areas that need attention. Run it only when the user asks for compass by name, and never start it on your own: a run takes dozens of tool calls and several rounds of questions.
+description: >-
+  Audit a repository for how well it suits agentic development and highlight the areas that need attention.
+  Run it only when the user asks for compass by name, and never start it on your own: a run takes dozens of tool calls and several rounds of questions.
 license: MIT
 disable-model-invocation: true
 ---
